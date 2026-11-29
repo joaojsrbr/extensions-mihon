@@ -40,10 +40,10 @@
   {
     "name": "Tachiyomi: Lycan Toons",
     "pkg": "eu.kanade.tachiyomi.extension.pt.lycantoons",
-    "apk": "tachiyomi-pt.lycantoons-v1.6.27.apk",
+    "apk": "tachiyomi-pt.lycantoons-v1.6.28.apk",
     "lang": "pt-BR",
-    "code": 106027,
-    "version": "1.6.27",
+    "code": 106028,
+    "version": "1.6.28",
     "nsfw": 0,
     "hasReadme": 0,
     "hasChangelog": 0,
