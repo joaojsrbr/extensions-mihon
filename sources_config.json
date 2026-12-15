@@ -80,5 +80,18 @@
     "nsfw": 0,
     "hasReadme": 0,
     "hasChangelog": 0
+  },
+  "eu.kanade.tachiyomi.extension.pt.imperiodabritannia": {
+    "sources": [
+      {
+        "id": "7355004027880350247",
+        "name": "Império da Britannia",
+        "lang": "pt-BR",
+        "baseUrl": "https://imperiodabritannia.net"
+      }
+    ],
+    "nsfw": 1,
+    "hasReadme": 0,
+    "hasChangelog": 0
   }
 }

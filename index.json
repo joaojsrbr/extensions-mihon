@@ -38,6 +38,25 @@
     ]
   },
   {
+    "name": "Tachiyomi: Império da Britannia",
+    "pkg": "eu.kanade.tachiyomi.extension.pt.imperiodabritannia",
+    "apk": "tachiyomi-pt.imperiodabritannia-v1.6.1.apk",
+    "lang": "pt-BR",
+    "code": 106001,
+    "version": "1.6.1",
+    "nsfw": 1,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "sources": [
+      {
+        "id": "7355004027880350247",
+        "name": "Império da Britannia",
+        "lang": "pt-BR",
+        "baseUrl": "https://imperiodabritannia.net"
+      }
+    ]
+  },
+  {
     "name": "Tachiyomi: Lycan Toons",
     "pkg": "eu.kanade.tachiyomi.extension.pt.lycantoons",
     "apk": "tachiyomi-pt.lycantoons-v1.6.30.apk",
